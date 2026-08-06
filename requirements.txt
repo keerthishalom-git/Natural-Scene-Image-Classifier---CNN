@@ -1,0 +1,6 @@
+tensorflow==2.16.1
+streamlit==1.38.0
+pillow==10.4.0
+numpy==1.26.4
+matplotlib==3.9.0
+scikit-learn==1.5.0
